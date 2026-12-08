@@ -12,10 +12,10 @@
     },
     "dependencies": {
         "@astrojs/react": "^7.1.9",
-        "@aws-sdk/client-s3": "^3.1178.0",
-        "@aws-sdk/s3-request-presigner": "^3.1178.0",
-        "@clerk/astro": "^4.1.33",
-        "@clerk/clerk-js": "^6.48.0",
+        "@aws-sdk/client-s3": "^3.1182.0",
+        "@aws-sdk/s3-request-presigner": "^3.1182.0",
+        "@clerk/astro": "^4.1.34",
+        "@clerk/clerk-js": "^6.48.1",
         "@react-three/fiber": "9.8.2",
         "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
@@ -23,12 +23,12 @@
         "astro": "^7.4.13",
         "class-variance-authority": "^0.7.1",
         "clsx": "^2.1.1",
-        "lenis": "^1.3.29",
-        "lucide-react": "^1.81.0",
-        "marked": "^18.3.0",
+        "lenis": "^1.3.30",
+        "lucide-react": "^1.85.0",
+        "marked": "^18.4.0",
         "react": "^19.3.1",
         "react-dom": "^19.3.1",
-        "tailwind-merge": "^3.7.1",
+        "tailwind-merge": "^3.7.2",
         "tailwindcss-animate": "^1.0.7",
         "three": "^0.187.0",
         "ulid": "^3.0.2"
@@ -39,7 +39,7 @@
         "@types/three": "^0.187.0",
         "fsevents": "^2.3.3",
         "tailwindcss": "^4.3.5",
-        "wrangler": "^4.168.0"
+        "wrangler": "^4.170.0"
     },
     "packageManager": "pnpm@9.12.3",
     "engines": {
