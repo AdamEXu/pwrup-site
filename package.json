@@ -14,8 +14,8 @@
         "@astrojs/react": "^7.1.9",
         "@aws-sdk/client-s3": "^3.1184.0",
         "@aws-sdk/s3-request-presigner": "^3.1184.0",
-        "@clerk/astro": "^4.1.34",
-        "@clerk/clerk-js": "^6.48.1",
+        "@clerk/astro": "^4.1.37",
+        "@clerk/clerk-js": "^6.50.1",
         "@react-three/fiber": "9.8.2",
         "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
@@ -24,11 +24,11 @@
         "class-variance-authority": "^0.7.1",
         "clsx": "^2.1.1",
         "lenis": "^1.3.30",
-        "lucide-react": "^1.85.0",
+        "lucide-react": "^1.87.0",
         "marked": "^18.4.0",
         "react": "^19.3.1",
         "react-dom": "^19.3.1",
-        "tailwind-merge": "^3.7.2",
+        "tailwind-merge": "^3.7.3",
         "tailwindcss-animate": "^1.0.7",
         "three": "^0.187.0",
         "ulid": "^3.0.2"
@@ -39,7 +39,7 @@
         "@types/three": "^0.187.0",
         "fsevents": "^2.3.3",
         "tailwindcss": "^4.3.5",
-        "wrangler": "^4.170.0"
+        "wrangler": "^4.171.0"
     },
     "packageManager": "pnpm@9.12.3",
     "engines": {
@@ -53,13 +53,17 @@
             "mdast-util-to-hast@>=13.0.0 <13.2.2": "13.2.2",
             "preact@>=10.27.0 <10.27.3": "10.27.3",
             "terser@>=5.0.0 <5.51.4": "5.51.4",
-            "ws@>=8.0.0 <8.23.0": "8.23.0",
+            "ws@>=7.0.0 <7.5.15": "7.5.15",
+            "ws@>=8.0.0 <8.23.2": "8.23.2",
             "zod@<4.6.6": "4.6.7",
             "@astrojs/runtime": "0.1.3",
             "@astrojs/vite-plugin-astro": "0.1.4",
             "@astrojs/internal-helpers": "0.13.3",
             "@astrojs/compiler-rs": "0.5.3",
-            "tinyexec": "1.4.0"
+            "tinyexec": "1.4.0",
+            "@clerk/backend": "3.36.0",
+            "@clerk/shared": "4.53.0",
+            "@cloudflare/workers-types": "5.20261201.1"
         }
     }
 }
